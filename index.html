@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MASTERCRAFT ANARXIYA</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+      background:#0b0b0b;
+      color:white;
+    }
+
+    nav{
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 10%;
+      background:#111;
+      position:fixed;
+      top:0;
+      left:0;
+      z-index:1000;
+      border-bottom:2px solid #ff0000;
+    }
+
+    nav h2{
+      color:#ff0000;
+      font-size:32px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+      font-size:18px;
+    }
+
+    nav ul li a:hover{
+      color:#ff0000;
+    }
+
+    header{
+      width:100%;
+      height:100vh;
+
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+
+      text-align:center;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+      url('https://images.unsplash.com/photo-1627856013091-fed6e4e30025?q=80&w=1920&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+    }
+
+    header h1{
+      font-size:80px;
+      color:#ff0000;
+      text-shadow:0 0 25px #ff0000;
+    }
+
+    header p{
+      margin-top:15px;
+      font-size:25px;
+      color:#ddd;
+    }
+
+    .ip-box{
+      margin-top:30px;
+      background:#ff0000;
+      padding:18px 40px;
+      border-radius:12px;
+      color:white;
+      font-size:30px;
+      font-weight:bold;
+      box-shadow:0 0 20px #ff0000;
+    }
+
+    section{
+      padding:100px 10%;
+    }
+
+    section h2{
+      text-align:center;
+      margin-bottom:50px;
+      color:#ff0000;
+      font-size:40px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#161616;
+      padding:35px;
+      border-radius:20px;
+      text-align:center;
+      border:1px solid #333;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px #ff0000;
+    }
+
+    .card h3{
+      color:#ff0000;
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .card p{
+      font-size:24px;
+      font-weight:bold;
+    }
+
+    .token-box{
+      background:#161616;
+      padding:40px;
+      border-radius:20px;
+      text-align:center;
+      font-size:35px;
+      font-weight:bold;
+      border:1px solid #333;
+      box-shadow:0 0 20px #ff0000;
+    }
+
+    .telegram{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+    }
+
+    .tg-card{
+      background:#161616;
+      width:350px;
+      padding:35px;
+      border-radius:20px;
+      text-align:center;
+      border:1px solid #333;
+      transition:0.3s;
+    }
+
+    .tg-card:hover{
+      transform:scale(1.05);
+      box-shadow:0 0 25px #ff0000;
+    }
+
+    .tg-card h2{
+      color:#ff0000;
+      margin-bottom:20px;
+      font-size:30px;
+    }
+
+    .tg-card p{
+      margin-top:15px;
+      font-size:24px;
+      color:white;
+    }
+
+    .tg-card a{
+      color:#ff0000;
+      text-decoration:none;
+      font-size:22px;
+      display:block;
+      margin-top:15px;
+    }
+
+    footer{
+      width:100%;
+      text-align:center;
+      padding:30px;
+      background:#111;
+      border-top:2px solid #ff0000;
+      color:#999;
+      font-size:18px;
+    }
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      header h1{
+        font-size:45px;
+      }
+
+      header p{
+        font-size:20px;
+      }
+
+      .ip-box{
+        font-size:22px;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <nav>
+
+    <h2>MASTERCRAFT</h2>
+
+    <ul>
+
+      <li>
+        <a href="#">
+          Bosh Sahifa
+        </a>
+      </li>
+
+      <li>
+        <a href="https://t.me/mastercraft5535" target="_blank">
+          Ranklar
+        </a>
+      </li>
+
+      <li>
+        <a href="https://t.me/SLAZZE_pro" target="_blank">
+          Telegram
+        </a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+  <header>
+
+    <h1>MASTERCRAFT ANARXIYA</h1>
+
+    <p>
+      Eng Kuchli Minecraft Anarxiya Serveri
+    </p>
+
+    <div class="ip-box">
+      mastercraft.uz
+    </div>
+
+  </header>
+
+  <section class="ranks">
+
+    <h2>💎 RANK NARXLARI</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>GRIFER</h3>
+        <p>5.000</p>
+      </div>
+
+      <div class="card">
+        <h3>MUSTANG</h3>
+        <p>14.000</p>
+      </div>
+
+      <div class="card">
+        <h3>GHAST</h3>
+        <p>37.000</p>
+      </div>
+
+      <div class="card">
+        <h3>WITHER</h3>
+        <p>40.000</p>
+      </div>
+
+      <div class="card">
+        <h3>DRAGON</h3>
+        <p>70.000</p>
+      </div>
+
+      <div class="card">
+        <h3>STRINGER</h3>
+        <p>80.000</p>
+      </div>
+
+      <div class="card">
+        <h3>ETERNITY</h3>
+        <p>100.000</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="token">
+
+    <h2>🪙 TOKEN NARXI</h2>
+
+    <div class="token-box">
+      1K TOKEN = 10.000
+    </div>
+
+  </section>
+
+  <section class="telegram">
+
+    <div class="tg-card">
+
+      <h2>📢 SHIKOYATLAR UCHUN</h2>
+
+      <a href="https://t.me/SLAZZE_pro" target="_blank">
+        @SLAZZE_pro
+      </a>
+
+      <a href="https://t.me/EchoRanger24" target="_blank">
+        @EchoRanger24
+      </a>
+
+    </div>
+
+    <div class="tg-card">
+
+      <h2>🛒 RANK SOTIB OLISH</h2>
+
+      <a href="https://t.me/mastercraft5535" target="_blank">
+        @mastercraft5535
+      </a>
+
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 MASTERCRAFT ANARXIYA
+  </footer>
+
+</body>
+</html>
